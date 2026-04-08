@@ -25,3 +25,28 @@ The team collaboratively identified key domain events, commands, actors, and pol
 - Clarification of system responsibilities across Borrowing and Fine services  
 - Discovery of key constraints such as borrowing limits and payment rules 
 
+ 
+
+## Date: 02/04/2026 
+
+### Process: 
+The team collaboratively worked on the development of the software that had been planned in the previous meeting. Each member took their prescribed service in the project and collectively implemented the features to a shared source control. 
+
+### Outcomes: 
+Updated the documents to include meetings and continuously developed the software for this system. 
+
+## Date: 03/04/2026 
+
+### Process: 
+The team collaboratively worked on the development of the software that had been planned in the previous meeting. Each member took their prescribed service in the project and collectively implemented the features to a shared source control 
+
+### Outcomes: 
+Updated the documents to include meetings and continuously developed the software for this system. 
+
+## Date: 04/04/2026 
+
+### Process:
+The team collaboratively worked on the development of the software that had been planned in the previous meeting. Each member took their prescribed service in the project and collectively implemented the features to a shared source control. 
+
+### Outcomes: 
+Updated the documents to include meetings and continuously developed the software for this system. 
